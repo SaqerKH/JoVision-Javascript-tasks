@@ -1,0 +1,17 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1F1E2E;
+}
+ 
+#clock {
+  font-size: 64px;
+  font-variant-numeric: tabular-nums;
+  color: #6C63FF;
+  text-shadow: 0 0 20px #6C63FF;
+}
+ 
