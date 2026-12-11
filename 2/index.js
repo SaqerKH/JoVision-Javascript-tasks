@@ -5,6 +5,6 @@ function createArr() {
     Arr[i] = i;
     sum += Arr[i];
   }
-
+  alert("Array Have been Created Successfully !")
   console.log(sum)
 }
