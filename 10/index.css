@@ -1,0 +1,111 @@
+html,body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1F1E2E;
+
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 250px;
+}
+
+input {
+  max-width: 190px;
+  height: 44px;
+  background-color: #05060f0a;
+  color: #ffffff33;
+  border-radius: .5rem;
+  padding: 0 1rem;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  transition: border-color .3s cubic-bezier(.25,.01,.25,1) 0s, color .3s cubic-bezier(.25,.01,.25,1) 0s,background .2s cubic-bezier(.25,.01,.25,1) 0s;
+}
+
+label {
+  display: block;
+  margin-bottom: .3rem;
+  font-size: .9rem;
+  font-weight: bold;
+  color: #ffffff33;
+  transition: color .3s cubic-bezier(.25,.01,.25,1) 0s;
+}
+
+input:hover, .input:focus, .input-group:hover .input {
+  outline: none;
+  border-color: #05060f;
+}
+
+input-group:hover .label, .input:focus {
+  color: #05060fc2;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+button {
+    margin: 20px;
+    padding:15px 35px;
+    border:none;
+    color:#fff;
+    background:#6C63FF;
+    border-radius:50px;
+    box-shadow:0 0 20px #6C63FF;
+    transition : 0.3s;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup {
+  width: 300px;
+  padding: 24px;
+  border-radius: 1rem;
+  background-color: #2A2940;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 0 30px #6C63FF66;
+  transform: scale(0.8);
+  transition: transform 0.3s;
+}
+
+.overlay.show .popup {
+  transform: scale(1);
+}
+
+.popup h2 {
+  margin-top: 0;
+  color: #6C63FF;
+}
+
+.popup span {
+  font-weight: bold;
+}
